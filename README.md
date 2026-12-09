@@ -35,7 +35,7 @@ I'm a developer from Bulgaria, studying at **SoftUni**. I enjoy building web app
 
 ## 📚 Currently Learning
 
-🟣 AI engineering · 🟠 Machine learning · 🟢 Advanced Django
+🟣 AI engineering · 🟠 Machine learning · 🟢 React
 
 ## 📊 GitHub Stats
 
