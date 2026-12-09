@@ -31,6 +31,8 @@ I'm a developer from Bulgaria, studying at **SoftUni**. I enjoy building web app
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="Visual Studio Code" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio" width="40" height="40" />
   <img src="https://github.com/devicons/devicon/blob/v2.14.0/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" width="40" height="40" />
+  <img src="https://github.com/devicons/devicon/blob/v2.14.0/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40" />
+  <img src="https://github.com/devicons/devicon/blob/v2.14.0/icons/azure/azure-original.svg" alt="React" width="40" height="40" />
 </p>
 
 ## 📚 Currently Learning
